@@ -1,0 +1,6 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "MNI-152 coordinates of each bipolar channel centroid as given in the release (field mni_coords; 'MNI-152 coordinates of each bipolar centroid'). The MNI152 template variant is not stated, hence 'Other'. Rows are virtual electrodes (bipolar centroids), not physical contacts.",
+  "iEEGCoordinateProcessingDescription": "From the release; registration method described in Bernabei et al. 2022 (doi:10.1093/brain/awab480)."
+}

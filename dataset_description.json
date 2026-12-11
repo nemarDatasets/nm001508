@@ -1,0 +1,49 @@
+{
+  "Name": "HUP Interictal iEEG Atlas",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "ODC-By-1.0",
+  "Authors": [
+    "John Bernabei",
+    "Brian Litt"
+  ],
+  "HowToAcknowledge": "Cite the dataset (Bernabei J, Litt B. HUP Interictal iEEG Atlas. Pennsieve Discover, doi:10.26275/lzhy-ox20) and Bernabei JM, Sinha N, Arnold TC, et al. Normative intracranial EEG maps epileptogenic tissues in focal epilepsy. Brain 2022;145(6):1949-1961, doi:10.1093/brain/awab480.",
+  "Funding": [
+    "Funders listed in the PubMed Central record of the article (PMC9630716): NIH 6T32NS091006, DP1NS122038; NINDS R56099348 (as listed), R01NS116504; Mirowski Family Foundation."
+  ],
+  "EthicsApprovals": [
+    "All subjects consented to data collection and sharing, and we performed all research through protocols approved by the Institutional Review Board of the University of Pennsylvania."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.26275/lzhy-ox20",
+    "https://discover.pennsieve.io/datasets/179/version/1",
+    "https://doi.org/10.1093/brain/awab480"
+  ],
+  "Keywords": [
+    "epilepsy",
+    "intracranial EEG",
+    "normative atlas",
+    "SEEG",
+    "ECoG",
+    "interictal",
+    "MNI"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Bernabei et al. 2022 atlas preprocessing (data authors)",
+      "Description": "Per the release description: 60-s wake clips at 200 Hz, bipolar montage, filtered 0.5-80 Hz; MNI-152 coordinates of each bipolar centroid; SOZ, resection and 24-h spike-rate labels per channel."
+    },
+    {
+      "Name": "NEMAR repackaging (harness/b3w13_convert_atlas.py)",
+      "Description": "Split per patient into BrainVision IEEE float32 files (values = float32 of the float64 release values), sidecars from the release fields, AAL3v1 lookup labels added to electrodes.tsv."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://discover.pennsieve.io/datasets/179/version/1",
+      "DOI": "10.26275/lzhy-ox20",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}

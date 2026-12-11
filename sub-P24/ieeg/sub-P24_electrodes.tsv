@@ -1,0 +1,13 @@
+name	x	y	z	size	type	atlas_label_AAL3v1	region_coarse	atlas_label_Desikan
+B1559	-34.3443	-28.0936	-11.6495	n/a	depth	Hippocampus_L	hippocampus	Left-Hippocampus
+B1560	-34.7822	-32.2718	-8.8835	n/a	depth	Hippocampus_L	hippocampus	Left-Hippocampus
+B1561	-49.0391	-44.0441	-6.9115	n/a	depth	Temporal_Mid_L	ltc	ctx-lh-bankssts
+B1562	-23.2647	44.0233	5.0772	n/a	depth	Frontal_Mid_2_L	pfc	ctx-lh-rostralmiddlefrontal
+B1563	-29.8392	44.4576	5.6935	n/a	depth	Frontal_Mid_2_L	pfc	ctx-lh-rostralmiddlefrontal
+B1564	-29.7985	46.0682	10.3278	n/a	depth	Frontal_Mid_2_L	pfc	ctx-lh-rostralmiddlefrontal
+B1565	-29.8392	44.4576	5.6935	n/a	depth	Frontal_Mid_2_L	pfc	ctx-lh-rostralmiddlefrontal
+B1566	-29.7985	46.0682	10.3278	n/a	depth	Frontal_Mid_2_L	pfc	ctx-lh-rostralmiddlefrontal
+B1567	-39.7122	0.2149	22.3527	n/a	depth	Frontal_Inf_Oper_L	ifg	ctx-lh-precentral
+B1568	-42.8546	2.9754	25.0810	n/a	depth	Precentral_L	motor	ctx-lh-precentral
+B1569	-49.1601	-13.0478	-1.8653	n/a	depth	Temporal_Sup_L	stg	ctx-lh-superiortemporal
+B1570	-55.6008	-12.5343	1.8065	n/a	depth	Temporal_Sup_L	stg	ctx-lh-superiortemporal

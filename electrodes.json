@@ -1,0 +1,14 @@
+{
+  "type": {
+    "Description": "depth if depth_elecs = 1 in the release, else surface"
+  },
+  "atlas_label_AAL3v1": {
+    "Description": "AAL3v1 label at the MNI coordinate (nearest labelled voxel within 8 mm), computed for NEMAR with tools/atlaslookup/coord_regions.py; not part of the release"
+  },
+  "region_coarse": {
+    "Description": "coarse region group from the AAL3v1 label (or 'wm' from fsaverage aseg), coord_regions.py; not part of the release; ParaHippocampal_L/R map to 'mtl_ctx' (parahippocampal/entorhinal cortex), corrected 2026-10-08 (the upload had mapped them to 'hippocampus')"
+  },
+  "atlas_label_Desikan": {
+    "Description": "Desikan-Killiany label at the contact's MNI coordinate: FreeSurfer fsaverage aparc+aseg (MNI305) voxel label (cortical DK parcel or named subcortical aseg structure); for white-matter/unknown/CSF/ventricle voxels the nearest DK cortical parcel within 8 mm, else the aseg voxel label itself (e.g. Left-Inf-Lat-Vent). Looked up for NEMAR by the ieeg-atlas project (enrich_b3/shardD/dlib.py); a derived label, not given by the authors. MNI152 coordinates were used unchanged in fsaverage space (MNI305), a few-mm approximation."
+  }
+}

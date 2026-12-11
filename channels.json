@@ -1,0 +1,20 @@
+{
+  "soz": {
+    "Description": "soz_ch of the release: 1 = channel within the seizure onset zone"
+  },
+  "resected": {
+    "Description": "resected_ch of the release: 1 = channel resected/ablated"
+  },
+  "spike_rate_24h": {
+    "Description": "spike_24h of the release: estimated spikes per 24 h (the authors defined the irritative zone as spike_24h > 24)"
+  },
+  "release_column": {
+    "Description": "1-based column of wake_clip / row of the per-channel fields in HUP_atlas_final.mat"
+  },
+  "type": {
+    "Description": "SEEG if depth_elecs = 1 in the release, else ECOG (subdural grid/strip)"
+  },
+  "units": {
+    "Description": "Not stated in the release (n/a). Values are as released; amplitude range is consistent with microvolts."
+  }
+}

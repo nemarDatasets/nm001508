@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	status	status_description	soz	resected	spike_rate_24h	release_column
+B1559	SEEG	n/a	0.5	80	200	bipolar	good	n/a	0	1	3464	1559
+B1560	SEEG	n/a	0.5	80	200	bipolar	good	n/a	0	1	457	1560
+B1561	SEEG	n/a	0.5	80	200	bipolar	good	n/a	0	0	55	1561
+B1562	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	430	1562
+B1563	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	508	1563
+B1564	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	3800	1564
+B1565	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	508	1565
+B1566	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	3800	1566
+B1567	SEEG	n/a	0.5	80	200	bipolar	good	n/a	0	0	9	1567
+B1568	SEEG	n/a	0.5	80	200	bipolar	good	n/a	0	0	27	1568
+B1569	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	18	1569
+B1570	SEEG	n/a	0.5	80	200	bipolar	good	n/a	1	0	234	1570

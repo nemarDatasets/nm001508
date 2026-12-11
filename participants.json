@@ -1,0 +1,20 @@
+{
+  "release_patient_no": {
+    "Description": "patient_no in HUP_atlas_final.mat (1-60). The release does not map it to HUP/IEEG.org ids."
+  },
+  "n_channels": {
+    "Description": "bipolar channels of this patient in the release"
+  },
+  "n_seeg": {
+    "Description": "channels with depth_elecs = 1"
+  },
+  "n_ecog": {
+    "Description": "channels with depth_elecs = 0"
+  },
+  "n_soz_channels": {
+    "Description": "channels with soz_ch = 1"
+  },
+  "n_resected_channels": {
+    "Description": "channels with resected_ch = 1"
+  }
+}

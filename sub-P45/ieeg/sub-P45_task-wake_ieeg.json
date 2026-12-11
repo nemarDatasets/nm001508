@@ -1,0 +1,19 @@
+{
+  "TaskName": "wake",
+  "TaskDescription": "60-s interictal clip recorded during wakefulness, selected by the authors (Bernabei et al. 2022) for the HUP normative iEEG atlas.",
+  "SamplingFrequency": 200.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 60.0,
+  "RecordingType": "continuous",
+  "iEEGReference": "bipolar montage (release description); each channel is a contact pair, located at its centroid in electrodes.tsv",
+  "SoftwareFilters": {
+    "bandpass": {
+      "description": "filtered 0.5-80 Hz (release description, Supplementary Table 2); filter type not stated in the release"
+    }
+  },
+  "SEEGChannelCount": 45,
+  "ECOGChannelCount": 0,
+  "iEEGPlacementScheme": "clinically determined",
+  "iEEGGround": "n/a",
+  "Manufacturer": "n/a"
+}
