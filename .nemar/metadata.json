@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "HUP Interictal iEEG Atlas",
+  "description": "A derivative atlas of interictal intracranial EEG from 60 patients with drug-resistant focal epilepsy recorded at the Hospital of the University of Pennsylvania. It contains one 60-s wake clip per patient (bipolar montage, 0.5-80 Hz filtered, 200 Hz), with MNI-152 coordinates for each bipolar channel centroid. Channel-level labels mark seizure-onset zone, resected or ablated tissue, and estimated 24-hour spike rates, supporting normative mapping of epileptogenic tissue.",
+  "methods_description": "Presurgical SEEG and ECoG recordings were processed by the original authors into 60-s wake clips in a bipolar montage, filtered at 0.5-80 Hz and sampled at 200 Hz. Each bipolar centroid was localized in MNI-152 space. For this BIDS version, the data were split per patient and written as BrainVision float32 files, and AAL3v1 and Desikan atlas labels were added to the electrode tables.",
+  "license": "ODC-By-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "John Bernabei": {
       "orcid": "0000-0002-3012-1263"
@@ -9,6 +14,30 @@
       "orcid": "0000-0003-2732-6927"
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "interictal"
+    },
+    {
+      "term": "stereoelectroencephalography"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "normative atlas"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26275/lzhy-ox20",
@@ -52,14 +81,11 @@
       "funder_name": "Mirowski Family Foundation"
     }
   ],
-  "title": "HUP Interictal iEEG Atlas",
-  "license": "ODC-By-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "157 MB (121 files)"
   ],
@@ -72,32 +98,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A derivative dataset of 60-second interictal wake-state intracranial EEG clips from 60 patients with drug-resistant focal epilepsy recorded at the Hospital of the University of Pennsylvania. Clips are bipolar-montage, filtered 0.5-80 Hz and sampled at 200 Hz, with MNI-152 coordinates for each bipolar channel centroid. Per-channel labels for seizure onset zone, resected tissue and 24-hour spike rate support a normative atlas for localizing epileptogenic tissue.",
-  "methods_description": "Wake-state interictal iEEG clips (60 s per patient) from SEEG and ECoG recordings were converted to a bipolar montage, filtered 0.5-80 Hz and sampled at 200 Hz. Bipolar channel centroids were localized in MNI-152 space. For this BIDS release the data were split per patient and written as BrainVision float32 files, with AAL3v1 and Desikan-Killiany atlas labels added to the electrode tables.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "interictal"
-    },
-    {
-      "term": "SEEG"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "normative atlas"
-    },
-    {
-      "term": "seizure onset zone"
-    }
-  ],
-  "source_hash": "63c16a4d60011258f059425834a7557a7e6013e27494b845000e315b73f9cb6f"
+  "source_hash": "917a5d98a76e7a0675103f47161bfd12af4dae5d3a74fccd310f278db10d72ff"
 }
