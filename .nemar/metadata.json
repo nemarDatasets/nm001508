@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HUP Interictal iEEG Atlas",
-  "description": "A derivative atlas of interictal intracranial EEG from 60 patients with drug-resistant focal epilepsy recorded at the Hospital of the University of Pennsylvania. It contains one 60-s wake clip per patient (bipolar montage, 0.5-80 Hz filtered, 200 Hz), with MNI-152 coordinates for each bipolar channel centroid. Channel-level labels mark seizure-onset zone, resected or ablated tissue, and estimated 24-hour spike rates, supporting normative mapping of epileptogenic tissue.",
-  "methods_description": "Presurgical SEEG and ECoG recordings were processed by the original authors into 60-s wake clips in a bipolar montage, filtered at 0.5-80 Hz and sampled at 200 Hz. Each bipolar centroid was localized in MNI-152 space. For this BIDS version, the data were split per patient and written as BrainVision float32 files, and AAL3v1 and Desikan atlas labels were added to the electrode tables.",
+  "description": "A BIDS-formatted derivative redistribution of the HUP Interictal iEEG Atlas, containing 60-second interictal wake-state intracranial EEG clips from 60 patients with drug-resistant focal epilepsy. Data are bipolar-montage, filtered 0.5-80 Hz and sampled at 200 Hz, with MNI-152 centroid coordinates for each channel and labels for seizure-onset zone, resection and 24-hour spike rate. The data support construction of a normative iEEG atlas for localizing epileptogenic tissue.",
+  "methods_description": "Clips are 60-s wake-state recordings from SEEG and ECoG electrodes, converted to a bipolar montage, filtered 0.5-80 Hz and sampled at 200 Hz. Each bipolar centroid has MNI-152 coordinates. For this repackaging, the data were split per patient and written as BrainVision IEEE float32 files. AAL3v1 and Desikan-Killiany atlas labels were added to the electrode tables.",
   "license": "ODC-By-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,15 +27,16 @@
       "term": "interictal"
     },
     {
-      "term": "stereoelectroencephalography"
+      "term": "SEEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "ECoG"
     },
     {
       "term": "normative atlas"
+    },
+    {
+      "term": "MNI"
     }
   ],
   "related_identifiers": [
@@ -96,7 +97,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "917a5d98a76e7a0675103f47161bfd12af4dae5d3a74fccd310f278db10d72ff"
+  "source_hash": "3037e2e4422feef7bfa43111a24e24dfc647ace8c0820d544922e822413fd77e"
 }
