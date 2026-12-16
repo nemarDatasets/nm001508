@@ -30,7 +30,6 @@ upstream float64 values); the amplitude range is consistent with microvolts, and
 ## Changes made for NEMAR
 This release contains the BrainVision IEEE **float32** conversion of the upstream Pennsieve v1 `.mat` matrix, split per
 patient (every written value equals the float32 cast of the upstream float64 value, verified across all channels). The
-original float64 `.mat` file (`sourcedata/`) is **not bundled** in this revision. Researchers requiring the original
 float64 `.mat` data can obtain it directly from the pinned Pennsieve Discover v1 source record
 (`https://discover.pennsieve.io/datasets/179/version/1`, `doi:10.26275/lzhy-ox20`) under the source ODC-By-1.0 terms.
 
