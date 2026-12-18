@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001508-blue)](https://doi.org/10.82901/nemar.nm001508)
+
 # HUP Interictal iEEG Atlas
 
 ## Overview
